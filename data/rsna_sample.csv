@@ -1,0 +1,1001 @@
+patientId,label,rsna_class
+8ccfe877-bac4-41f7-b7d2-391852bd3c76,0,Normal
+84b6f24a-c2a8-4c3f-bc5c-68ab2e5872d2,0,Normal
+33ef7198-c976-4bb9-82ba-9ed9a73350ac,0,Normal
+58d2d2b4-4bce-40ae-8993-a26390e128ee,0,Normal
+9c24de6b-63ba-4f9d-b517-10b362a0446a,0,Normal
+7d3f01b0-1283-49f8-94f9-17d751a8b3a9,0,Normal
+9e9cdb6c-1a5d-4bc0-8a66-e0bef45f625b,0,Normal
+9a135cec-aeb2-499d-8c12-6f8687b63178,0,Normal
+27c98d87-8bda-4d17-847a-2732aa50e55c,0,Normal
+80e3de30-603c-425c-9f82-4b477dd70a1c,0,Normal
+7d3fe400-3bd6-4a48-a2eb-2ffcfb36e01e,0,Normal
+9af9eda2-62ce-474a-90db-1a3d30b3ee87,0,Normal
+9fa9dd9a-d129-43b0-8029-1e09798402b4,0,Normal
+74bf8577-46a5-4066-bdaf-8952dacb2712,0,Normal
+34bf2fcd-131a-428c-9a21-cd2fa9041f9b,0,Normal
+6e318106-e492-45f7-9393-dd642359f08f,0,Normal
+37d596c9-2e31-4e7d-8fbf-13b94853c811,0,Normal
+7fe04b2d-3883-47b6-9921-c610a308fa9c,0,Normal
+9cd163df-3b96-4dd3-be8f-222d6954b167,0,Normal
+82e7f34e-2d4d-47e8-bd42-0a8dac678265,0,Normal
+29ce63f4-8e2d-4266-9b3d-00949aada503,0,Normal
+9e1f1160-8d17-47a9-9d39-9524496f8c48,0,Normal
+8f75318d-7719-49be-b3ca-523940d6ba7d,0,Normal
+84c3c816-eb8b-4a44-ae5f-e589011ae9fc,0,Normal
+33dab529-a41a-4475-92e3-0d021883a128,0,Normal
+7ccacf95-ccc2-446b-8f5c-08b32411bed6,0,Normal
+85ff75dd-4799-477c-83c7-7324f1e4ad91,0,Normal
+75e23cd3-39cd-4afd-b15d-73dc9d78a337,0,Normal
+41c24e94-d448-4ec6-8b41-1c2c7497664a,0,Normal
+7f544a3f-e003-4f07-a3ce-6416930f0d0c,0,Normal
+59a1ac85-63e2-427b-9f15-9321caf1c4b4,0,Normal
+38d8647a-5c4c-43ae-8daf-73a21f2a4e4d,0,Normal
+62ceada1-7d9e-4ad4-922c-14bee84f8a0f,0,Normal
+087d375c-c266-4069-84dd-4d1d9d906539,0,Normal
+78b6c826-ed88-4a05-b038-e4cefbabcd27,0,Normal
+57dc292a-8273-4eb8-87e2-2faad0a23288,0,Normal
+46ed3eed-7206-4235-b4d3-ffeeb54b0728,0,Normal
+070efe1f-2b7a-4585-9e9b-561a4432fa57,0,Normal
+43db9133-c2d9-42a9-bf91-2ea2bc256fbb,0,Normal
+9a60bd0f-4a87-4fed-923a-7fa8ab4d9000,0,Normal
+70e0719d-3ab0-4e00-8cb7-e8d85ef6df4d,0,Normal
+7a4e441c-4497-47af-ade0-396d45782e03,0,Normal
+9fa98c4a-50fb-46e2-bbc9-67e9c177a088,0,Normal
+7a74e2ed-5942-4cbc-b5cb-84a4f5ccf105,0,Normal
+9b1df62b-c463-4379-99dd-6e0fa8b89db5,0,Normal
+15e58227-dc56-4040-9c5a-c574cbcbe559,0,Normal
+68d6f135-b26e-460f-803e-4789044ed367,0,Normal
+8bac8adc-1018-4883-bf18-76ed55b644df,0,Normal
+15caed66-ea48-488f-8c54-4f6debd7645d,0,Normal
+8f00dec7-85d2-48b7-995a-0a139798320c,0,Normal
+16b81782-5c25-4dd2-89f5-8008aec5259e,0,Normal
+009eb222-eabc-4150-8121-d5a6d06b8ebf,0,Normal
+76f54014-f16f-4010-8f53-4a9237281615,0,Normal
+9fc44c1b-3542-4d4d-ae7b-cbb750a90999,0,Normal
+9c83ee45-8c37-4540-8072-f3a9dbeeafbc,0,Normal
+9aebf925-a875-4849-b395-7ac6952aa86f,0,Normal
+7af9fe89-6e32-4057-9196-1d02f66ec3f4,0,Normal
+6d44602a-e27d-4454-95fc-e1043d30a97d,0,Normal
+71ced5fc-e588-4536-b79a-011e99a7e524,0,Normal
+036a1ed9-6ce8-4a5c-80aa-4790abe94dfc,0,Normal
+77e5b5d5-e712-4367-9366-d2a4002d6019,0,Normal
+54a2c7b2-89dc-4f5a-b148-41be979cf90b,0,Normal
+8b869cb7-6ca0-454c-a9c2-cda67d8762f0,0,Normal
+7c077478-921d-4701-979e-b1d1bcb919eb,0,Normal
+9b59d220-9502-4997-bb55-ecc4064e1788,0,Normal
+8f299798-432f-42dd-80a3-5c8313192d4e,0,Normal
+62f2828b-2d93-41f9-bcfc-7d8abd1e8899,0,Normal
+42e70b52-5f58-4106-be26-f49b4bcbc4d0,0,Normal
+78c9057c-9d17-4124-9e6a-a634ab85275e,0,Normal
+69e38864-ac4e-4475-b29c-b48462d16b35,0,Normal
+42c5ee55-68c6-4136-a533-779a9c4438b7,0,Normal
+7c240d6a-2230-41f2-a4cd-9f0d00466074,0,Normal
+83ad1194-5a47-46fa-aa3c-39453ebe6896,0,Normal
+9a74e24a-7b2b-4318-99d3-d783e67dbbfe,0,Normal
+8b3dccfa-0ea1-4503-9c12-47bb4008b271,0,Normal
+9c316842-ca47-42ad-95b8-3202dc41494a,0,Normal
+7f41d711-55ff-44a5-8857-b02eb300174b,0,Normal
+7bbf45a4-044c-412b-b291-e398ff839c01,0,Normal
+6c90b38e-795a-4a29-960a-20a5d86c7725,0,Normal
+74c665ca-a728-44bc-8131-8e15ec862cbf,0,Normal
+6ca2313e-ff26-430d-aa93-140fca952ab4,0,Normal
+59ffc415-e14b-47b2-86f1-07e41fee2846,0,Normal
+72f588ad-c511-48ca-adc8-0f052154362c,0,Normal
+33a2a0e3-3c02-4d03-acf9-183932ebfa09,0,Normal
+76d2bb0c-5802-4909-8e70-079710022536,0,Normal
+34baaab0-0f22-4556-b860-97e1c18d0583,0,Normal
+8b449ced-e29c-4cd6-87c8-d2439d5f2db1,0,Normal
+08dc2e8b-754a-47ad-97e2-efe6e14fd732,0,Normal
+8e763690-1052-499f-abbb-7dd63e15149a,0,Normal
+89a70e5a-1a24-46a0-9b60-e0780752a1d7,0,Normal
+91e79237-1619-4698-9031-b12456ac426e,0,Normal
+44ee4739-b5ff-402c-a4d1-b6bd7362024b,0,Normal
+079fa565-0c4e-46a2-9a3c-f6341d97fd5c,0,Normal
+82f8bae2-5de2-45ab-92f6-b358d52c2938,0,Normal
+65a018da-8ac3-4394-aae9-2720e36887f1,0,Normal
+6fcf6a3a-dd47-4a67-9bea-c670f1d94acc,0,Normal
+9f296b8c-fa45-4914-a69e-900ae19118ba,0,Normal
+65b7888b-af92-47e8-afb8-44365bb4ac8d,0,Normal
+57bd0264-c56d-4266-b74a-b731212b6037,0,Normal
+67bde75b-1e5b-4697-a639-786524a36306,0,Normal
+7f86ef64-225c-44ba-a1ab-e4ec82945ff0,0,Normal
+50f59689-fcc2-400c-8d9f-2a57df5c56ea,0,Normal
+8d004cd3-8e35-4b9c-acec-fdfa3a474431,0,Normal
+9c36a9f4-1e6e-4938-b827-a97c23afd77b,0,Normal
+24ee3bb1-b7d3-4d1f-908d-6598df7411b8,0,Normal
+74b0e0b5-eaa2-4112-a15a-e3b883907053,0,Normal
+8b136428-7100-41cf-996b-a46427db1b18,0,Normal
+8c55b222-9d23-4dfe-bddd-a4649cb70c63,0,Normal
+37fa8cec-dec9-4772-9773-9fb2b26b041e,0,Normal
+8a3166ec-e855-4ae5-afb8-f0d9ef7cedef,0,Normal
+8f8ec915-b753-4e10-8c17-936e2e548b56,0,Normal
+9b1a6d45-e0e8-40da-8327-149461e79b8f,0,Normal
+8ed3380c-44db-4df7-8078-7a47dbdba32a,0,Normal
+9e743877-0a64-443e-a305-3771a2e7ee89,0,Normal
+32b54814-6d30-4cbf-9d41-e6c98f3fe375,0,Normal
+22da0004-e69d-49c5-bde5-252ab5895da0,0,Normal
+7bb922b4-5e41-483d-bde3-6ae4fdfc5ab8,0,Normal
+33a272fa-62f1-4a2f-993b-79a5431e3ba2,0,Normal
+8fd24fd1-4a0e-41de-b043-f3e1438b7f10,0,Normal
+7dae5837-707b-47c8-9b91-823f68680867,0,Normal
+10ec7da5-0d58-4c84-bcdc-180591028054,0,Normal
+89f5e0a9-1dbb-4e5c-8d1e-38e6c4638db5,0,Normal
+8f755ed6-51c4-4af7-8130-10a3c76a1ab8,0,Normal
+88e9bc86-ecfa-4a58-845b-b9cfb01d201b,0,Normal
+78daac38-3778-42d1-890c-8c321ada2c11,0,Normal
+8af4747a-c1a1-46f3-a47b-3896d99bf17e,0,Normal
+8b7d8e04-1edd-47f1-bbaa-4d24fc2bd64d,0,Normal
+7cc1b757-2b45-4d61-83ca-dbf4b5838939,0,Normal
+18cd05d0-f86e-4087-bdb1-36ae4307ba4c,0,Normal
+52d1f158-6cde-4676-94bf-bc5f8bab0cc6,0,Normal
+8f4263bd-bd47-48ab-b021-1a7a9af0ea37,0,Normal
+8de26f7e-0485-412f-9761-c705fb70fb58,0,Normal
+8b0fc04c-70fd-4648-b5df-12f8bdb24862,0,Normal
+8d428c40-37c4-4a95-bce1-eba03d848db4,0,Normal
+67d72432-8ea3-448c-943c-54d63a10701f,0,Normal
+8c2d4d9f-d7b4-4627-a548-e56085bbef08,0,Normal
+75f8886e-c4df-42c9-b0d4-3fea3dc4858b,0,Normal
+33f64978-7afc-4831-9546-bc93c2c817f3,0,Normal
+8f02a470-8b8a-4cbe-93da-06b39a41db32,0,Normal
+57ec4b6c-3b10-4f00-8644-26f808e0465c,0,Normal
+091d9bb8-eb0e-48ef-946a-254a4f8f0a0b,0,Normal
+37c522d1-93b0-4b70-9cf7-3ae932a7a70e,0,Normal
+69f347b2-780b-4f70-af6c-d8f664dff9a2,0,Normal
+21aea18e-5904-4663-9d36-54a43b90e4d8,0,Normal
+73bf15b5-58dd-4aa2-974f-2749e0a5fd92,0,Normal
+6eef0ab9-47c0-4b01-bd5d-7caa17593e87,0,Normal
+75fda83e-e393-4928-bed4-3b7a611fe3c8,0,Normal
+6d52870d-72f5-454a-98dd-07036177d74f,0,Normal
+75d91c02-dac0-493d-9ed6-451b19ffb124,0,Normal
+90a4a31f-ffc0-440f-bdc9-975ef54bba40,0,Normal
+53e37b9f-3231-44e8-8bf1-56eaaa6e49c4,0,Normal
+16c68f73-6276-44e1-a40a-b15a0b807924,0,Normal
+6e9ba3d1-a0ff-4847-a865-5c649f319aa2,0,Normal
+46e03a36-7c4a-4c20-a0b9-612e1469998d,0,Normal
+7a3c6629-9290-4e24-84b2-fd2f8cba17e3,0,Normal
+07ec1c73-c77a-4b43-bcc6-96f94cbd32ac,0,Normal
+9f2d2fba-214b-429f-a633-48dec946998a,0,Normal
+8ebe4294-7b95-403d-985b-da0943b80f3f,0,Normal
+8f8a8f8c-b8dd-448a-a4a7-81725240f1cb,0,Normal
+7a391371-52fb-4f1b-af7d-3305c528d33d,0,Normal
+7e500090-9e6c-4c11-b467-ff6d8b734b2f,0,Normal
+18d48b37-94c0-4ad3-ad89-fbe7166b2f5f,0,Normal
+91cd1a6a-abb6-41b2-abcd-dedbc716e2d8,0,Normal
+8c69bdc1-3290-485d-adde-edb625349837,0,Normal
+6c814e6f-9407-43e6-985a-3ad5646bc477,0,Normal
+9df32a52-a507-4385-b49d-12fbdaeb22bf,0,Normal
+49c8003f-80cc-4d41-b553-32aea9a95802,0,Normal
+12f43927-7592-404e-87c7-4027e114e7ff,0,Normal
+58c929c1-50fa-4b59-987c-3d5a11750fb6,0,Normal
+15c81382-6b4c-4e2e-ab79-db95f66de400,0,Normal
+15fa29d8-09cf-436e-8bf8-cd85b260f2cc,0,Normal
+78e99774-4538-4cee-aa1e-f7c64c2dbac2,0,Normal
+84fbfb70-4133-44c7-9c1d-67fc20d011df,0,Normal
+50acfb42-e161-455c-982f-78d2ffeb12e3,0,Normal
+28b800b9-9a1f-452a-a13f-381369f4d8f7,0,Normal
+66aa8f78-13e3-4e42-94a2-75e41d43f7f6,0,Normal
+8c4421ee-115a-472c-b3cd-48c6c3b8e42b,0,Normal
+7bb751e1-6d7d-4640-b48e-fb1ea39b0ad9,0,Normal
+8cfcc69b-d659-4888-8551-790891d8568e,0,Normal
+18f8382a-edb1-4e16-b0a0-9cccf86a895c,0,Normal
+8b6f9000-3a4f-4d1d-a47c-df528f9b6be1,0,Normal
+73fd2eb6-5d51-4f15-8cf2-4a8159592d2f,0,Normal
+8e19bbae-f2e3-4e16-bea1-cae6a3810350,0,Normal
+9d726da1-e0cc-4262-9b8e-10b0faf32f3b,0,Normal
+9f8586c1-b803-4eb3-8d27-61e7cec5db11,0,Normal
+6f6eea6d-aeca-48ad-a730-ba52981111cd,0,Normal
+9aa4dae2-8ea0-4be7-84a8-3c710288a19e,0,Normal
+083e7d20-cee0-482e-acb5-029868b78fb8,0,Normal
+8b04816f-bfda-40ea-83da-d7471bae81bf,0,Normal
+61b32ca0-a2f1-40db-a18f-0bbfaed05a09,0,Normal
+67ec68b0-a5ea-4744-83b8-8a8f6a770288,0,Normal
+6f41f78b-66db-40eb-b657-e07470a50d24,0,Normal
+9f3b98ca-4292-427b-8aa9-0b1c085b1c48,0,Normal
+89dd8f63-8320-48f3-b142-d903f40d5c8c,0,Normal
+6eb6709e-9031-41a1-a033-fdecda741b96,0,Normal
+9e030d59-a98d-4ab2-8870-bdf1499b2bd8,0,Normal
+8ddd4aaf-983e-4a98-9cc3-b275887b95e5,0,Normal
+17a46e10-30d3-4ddb-bcca-a6316b20c509,0,Normal
+59fe31b6-e98e-432f-aaf0-8d0a84f1a179,0,Normal
+9f0cf002-f237-4706-bbf5-a4f337e5f3f5,0,Normal
+55f2867a-5c49-4ea2-a9d7-9f8bb977222c,0,Normal
+8e3c125f-644a-480b-98c4-220a3eb10ccd,0,Normal
+50d3ac2c-2a61-4f81-a4b2-80049dce0770,0,Normal
+24a0f5b2-e762-4c07-ac23-b190fb0211ce,0,Normal
+6dfdf6eb-a00d-427d-914b-281b4ef39dd3,0,Normal
+51daa411-4fb0-42f0-aa15-46c332656c04,0,Normal
+9aa7851f-8f7b-4087-9506-0b003006f153,0,Normal
+67c8fe1f-1823-4ccb-adae-f87ea3193425,0,Normal
+57a356a4-5201-4956-8818-d5cb8036633f,0,Normal
+9efc0b02-fac6-434a-92c8-23532b871175,0,Normal
+7e186a19-babe-4152-b882-e3eae737b9d7,0,Normal
+15da61c5-38ac-4490-a468-91e67f295825,0,Normal
+8dbaa184-772b-4b74-8983-9cfbd2e92860,0,Normal
+76feb952-4a70-4918-8a8d-881eb14bdcbe,0,Normal
+53e8706e-4bd3-45d8-89e9-af18bf665e67,0,Normal
+8b2e301c-ad07-41d9-9575-f7fc2f6d5b54,0,Normal
+65ffbc68-367f-469a-9246-9277b57bd615,0,Normal
+23dde3cd-bdf6-4586-bf6d-8e3306c71455,0,Normal
+7c84bee5-a16e-48c7-b84a-6b61b0d62ce9,0,Normal
+8e37552e-0410-4afa-a22d-c9084e9f09e2,0,Normal
+11beb646-df06-43e4-9a42-457a9a8a87e6,0,Normal
+6e108fd0-3d57-4c27-a7ab-16d9de2b4c70,0,Normal
+8e741a09-277a-4078-a1e7-6bdb093f6e79,0,Normal
+69a9b1fd-3ad7-4bb2-b6a3-7540fdc34b96,0,Normal
+89cb2858-89da-45a2-97ee-f68fb2415039,0,Normal
+6f9f12b8-533d-40f0-b685-1cdf8a6854e5,0,Normal
+7e722f23-4ffe-4448-96d2-a219b56d47ce,0,Normal
+76a5208a-c10e-4182-a671-06f10c9bd323,0,Normal
+7dd70f51-5d1b-49a8-9947-aabd95bcfb99,0,Normal
+16edb34f-c48e-44bf-81a6-4d1155c213cb,0,Normal
+8ce38d07-8569-41dd-beb9-40d9afc3f2cc,0,Normal
+7cfa7316-e944-456b-98e2-498acbbd8190,0,Normal
+9fa5b4ad-e116-4a36-8778-b2b55b7604b4,0,Normal
+34e84fe0-d532-47ef-af4f-250f9ef1c020,0,Normal
+81aadd4a-2cc5-464a-becd-37c91997e92a,0,Normal
+8ddb703e-4cbf-4570-8395-70d0c4b7fff0,0,Normal
+8a02723f-d20e-4172-943b-50e0b99ecb7b,0,Normal
+8b558fb6-d2d5-434a-83f4-8c37eb36e78c,0,Normal
+8f9bfc6d-dc1f-495f-b00a-91055613d458,0,Normal
+7c919028-8325-42d6-8d89-c88595251616,0,Normal
+7aa4a98a-abff-4b58-b20a-a2c43e5e8379,0,Normal
+6db9f53d-bff4-401b-b876-7965db9c0b31,0,Normal
+79d6e398-6ee6-4c5a-b924-a082d3c1cce9,0,Normal
+8efbae3f-42e7-45f4-8cc8-be6a572bbe73,0,Normal
+6d434242-2856-476f-8b14-f8ddb2cfd858,0,Normal
+8e6ab6c7-99f4-44b3-82a0-91ca0b07556a,0,Normal
+68f722e5-6b7c-44f9-9224-079cc00a62b9,0,Normal
+48a44f52-7fb3-4384-a76b-f6170b03a357,0,Normal
+56b278f2-ab29-48b5-9602-b7ec496885df,0,Normal
+7c62e839-540a-4c2f-8ee8-ea6f3c4c4dfe,0,Normal
+9a2e09e1-071d-43b8-83f1-ca546b1f0a03,0,Normal
+7fedb49f-a0d3-4b14-9c8b-0fb24d8ad067,0,Normal
+8eff11d0-2aa4-4033-8e25-3956bc0568b1,0,Normal
+38a2d9bc-5487-4abd-8431-698574ab58be,0,Normal
+44cb1e82-07aa-491a-b55a-ec03773ecad4,0,Normal
+33e4e43b-054b-4537-9cd6-0fe574f7d337,0,Normal
+7fb3786c-5045-4a90-981d-c55b53d4d5d3,0,Normal
+8e3f8832-bc51-4297-ad37-adfe59ef9d0d,0,Normal
+8a58d9e2-9cf1-405b-8e7e-102117a8200d,0,Normal
+46b94836-225e-4959-9a7d-03ffb0dcfa4e,0,Normal
+7dafcc49-2627-433f-b5c2-3a0e938848d8,0,Normal
+27fdc9c2-5544-4142-92ac-11a1264d4fb8,0,Normal
+07f59492-1b36-4ff7-98b0-df996bf4fc4b,0,Normal
+7f3c3430-4f1a-4793-b2d3-7ec2b637e2f5,0,Normal
+7dece74f-6189-4e58-8d14-0659b1db8527,0,Normal
+85aadfc1-5df3-4076-baf7-c511b627713d,0,Normal
+56e4c4ac-6058-4f94-b2ea-9594ebdf38e3,0,Normal
+9d7eada8-ca73-4814-b5fe-81e1bd3dc540,0,Normal
+47d188c2-6a54-4548-975e-85a63643b08b,0,Normal
+15c181df-7b7c-47d3-ac5a-130b6047c1a0,0,Normal
+8a14a02a-0867-491c-aa6f-fc0f643ffeb4,0,Normal
+7ba10ccd-c6a4-4a4e-a709-9cf7d6f7784a,0,Normal
+9c9ab747-cfb4-4407-af1c-4085e95f38ef,0,Normal
+76f57f57-67d6-451c-b989-9d10ebc9d2ce,0,Normal
+7bf63a1c-b377-424a-a458-4e4fa5e2d2c8,0,Normal
+43d4fb57-af71-459e-9494-f6d9205ff6cf,0,Normal
+64be5fab-9938-4e79-9633-1aa4ee33ebf5,0,Normal
+44a8fb24-5f75-4e9a-a187-70f3e608fd62,0,Normal
+91a4c9e5-1800-42ca-87d1-6762cd65bf51,0,Normal
+15c50f7a-a638-4665-9101-cc2ffdc39a43,0,Normal
+7dcad195-26c3-434c-a280-9896068db98b,0,Normal
+7d04343a-f255-4f32-a14c-2b05929a667f,0,Normal
+8da250c6-2d84-4977-b539-dff43c3ba1f5,0,Normal
+7b2ceed7-c717-4cc4-b311-d58da6fd8fc3,0,Normal
+28b55977-46e6-4113-a582-e93ba5c25cd6,0,Normal
+9cdd71e2-ca33-4fe6-90f3-153f8f76e5dc,0,Normal
+9d4fab12-d3fa-49ea-8285-82b70452b529,0,Normal
+43e9313d-47be-4c69-8b6f-655d6404d7f0,0,Normal
+52c173d2-14e2-4b91-9770-e2f7900399de,0,Normal
+7c32749b-40bb-47ad-9df1-33d55e697a89,0,Normal
+58bf27e0-a307-4d29-a977-511340f4572f,0,Normal
+85e72666-5791-4882-b0ee-c0635c97ecd7,0,Normal
+38d37747-f284-4263-8bc2-2ff3f085a1b8,0,Normal
+8c4c2c88-5e6a-43b5-aec0-c5d68beb586a,0,Normal
+9a23150e-d062-44f0-83a2-709258cc6410,0,Normal
+9e9a8575-e291-4c28-9ba0-3a63989b0803,0,Normal
+51db6790-fd3a-4148-8dcd-efd11efadcdb,0,Normal
+44ef7542-d997-4d06-adeb-9f72a5588d47,0,Normal
+7fbf1fe8-f97d-4e7c-9ac2-65d4e06f33b4,0,Normal
+90fe691c-122b-468f-a633-282e18eb94e2,0,Normal
+8ccc88f0-d99a-4a69-bd80-0a1dc8b48258,0,Normal
+90ec4fa0-4405-4fcd-926c-6323158fded2,0,Normal
+40abf906-d723-4ea3-ac96-b940c8bb33b1,0,Normal
+50ac73f3-76ef-4610-a62a-88ef8addcec3,0,Normal
+8cff6974-c206-4db4-849c-f6a20dd09383,0,Normal
+47c78742-4998-4878-aec4-37b11b1354ac,0,Normal
+89b562f9-7ad1-4fe6-93d0-04727a5e2030,0,Normal
+16d4d825-3334-424d-9bfe-0e6fb28c678a,0,Normal
+79f03dba-1c8f-4993-8065-8664494051ed,0,Normal
+40de7d48-6a58-44e5-bfe0-1300057f8d85,0,Normal
+7be07806-aee9-43a1-9240-62dbcdc9d79a,0,Normal
+89c4d460-8231-46dc-bf13-901d61cebc51,0,Normal
+9af51a7d-3828-4b7b-9656-484b25140e61,0,Normal
+045e3b0d-46ef-4a89-8795-0a85a2be0d6b,0,Normal
+7f5b9640-bd17-41d8-afb6-57f02684ef19,0,Normal
+8b1cd490-a9de-4c63-9fb6-3758d1413838,0,Normal
+53e21159-fc48-450d-9377-c3dc4463a28e,0,Normal
+11e13a2f-fc65-40c6-82d8-fa5aa88495a0,0,Normal
+44bdfd06-2293-4d2a-997e-81153a2808db,0,Normal
+89b60fb5-b6a2-49a1-ac55-7defb6126414,0,Normal
+82cd9979-23bc-422a-86a4-3987ffccf77b,0,Normal
+44f0cc59-9125-430f-9331-03b19383cfb9,0,Normal
+49c82326-6e3f-4ad4-a755-4afb08da3066,0,Normal
+7e04475c-5234-4db1-b708-5b18704b6010,0,Normal
+8e7b6b7f-1efc-48ca-89a8-061c17d51a15,0,Normal
+87f8135a-b41c-4e39-83b1-ffd421057f82,0,Normal
+87c29c2a-db5a-46ba-8112-fe4a09a6e58e,0,Normal
+8c0884c4-7227-4d9f-8b94-5bd29b2c3e20,0,Normal
+09edbe84-9f36-465b-b227-00abd25c9afc,0,Normal
+8d7a4925-c838-449c-bb08-8e7699322366,0,Normal
+7f7c58dd-8b4f-464d-bdcb-05c4cb8c5405,0,Normal
+69df60a0-cb3d-4da5-9a3b-9d8c36e2c113,0,Normal
+068ae297-8397-463e-927e-cb6693aeb8b5,0,Normal
+8f719c99-d7f6-4e27-a5f6-3a259dc60b61,0,Normal
+8f3b080b-1c92-4319-9778-267d8d55fe1f,0,Normal
+10a50075-8c2f-4335-891f-e11127e87dbc,0,Normal
+7cb8a47f-8230-4f10-bfca-075cb339ab86,0,Normal
+38a1c8b7-dc85-4fef-902d-bee0005f996f,0,Normal
+9c91adc4-bb69-4e9d-a1d7-951c6fcd5f9b,0,Normal
+73ace93d-59b5-4895-91d7-cbe632e3a024,0,Normal
+88b30c18-843f-4c50-ae65-52b03b1a9486,0,Normal
+72a5d9ae-5195-446b-8ca4-42958f92a491,0,Normal
+8c9a86b2-45c2-4435-acd0-2eb1c7dcf73f,0,Normal
+6e51d60e-f6de-4f34-9534-ccc085e41f53,0,Normal
+8cf63742-b23b-43e9-8834-ec72713cb33f,0,Normal
+9bd3581e-716d-49de-b4d7-cfec9a66e09d,0,Normal
+83b91807-5f6e-4938-b9c4-b8ce8b64cbf4,0,Normal
+43d80aad-ae7f-4f59-97b5-7bcfe1203fdb,0,Normal
+8a415e6e-eab0-428d-b861-8f4b3f2f657c,0,Normal
+63d490bd-f6b7-4815-8213-a515525d0ee1,0,Normal
+8c51d199-1882-4a94-b660-0143c8a90a84,0,Normal
+10e2a82e-57bd-480e-9b69-e4ec1565b0ab,0,Normal
+75ed8091-a23e-4dba-84fa-014f5920e9a5,0,Normal
+7d88aae7-e8a9-4f56-985a-72f238754764,0,Normal
+15bd1033-0a76-4f21-a6e2-ce3dc0ec41e0,0,Normal
+09c869c1-27a6-48cc-bb9c-3eeed5863564,0,Normal
+7f855bcb-ce9f-4458-80f5-f613cf9b71a0,0,Normal
+81b2f859-4b10-457d-8130-fae721795d99,0,Normal
+55aecdc5-76dd-46c0-85e9-58e47199894f,0,Normal
+57bf80ea-1cad-47fa-b5df-bb66623bcf95,0,Normal
+7ffa12bc-05e7-467b-ae93-e1eaf7dcd5c3,0,Normal
+8df52c85-df58-45e1-9142-7bcdd4d22f71,0,Normal
+6dfd2625-34ab-4bd8-8de9-4fdb1d261bde,0,Normal
+7ac64e7f-f379-4eb3-a0d5-89b59db846f4,0,Normal
+51d98c1e-43ac-41c6-829f-9c06a63391bb,0,Normal
+69f67e49-d9f3-4763-b2cb-db657f1d0a58,0,Normal
+15b84543-6888-481e-bdb1-f177de3d1f14,0,Normal
+41c5032e-0c2e-4d64-8f7e-f41e5fa881e7,0,Normal
+6d980149-cb04-4840-9260-f076f5151485,0,Normal
+8c2e89d4-86c2-4019-a5cc-80570b8c4dfd,0,Normal
+89aeafbd-37ed-4ff7-a8cf-3e6e5cf803ef,0,Normal
+17c8b1fc-07c6-45e7-8328-2fa3bb75b5f9,0,Normal
+9e44dd90-b1e7-483a-9e7e-4ef2e6104330,0,Normal
+7b3daf31-affa-4499-8443-58d7d6196ca4,0,Normal
+44d49258-04cd-4169-9b07-773d4eef8aec,0,Normal
+8af1f9a6-ce1a-478f-b0a0-74c1e0c09d9a,0,Normal
+8d56bf18-c3e3-4872-9fc0-a3db283b0cee,0,Normal
+62ec09ed-1610-4e22-91f1-dab682d5c2cc,0,Normal
+87c2b21c-7a98-492d-94c8-4f72620c5847,0,Normal
+16e739a9-214a-45d1-a2d8-b7b19a167dad,0,Normal
+38adcca4-6486-4169-ad60-07f8dec4e11a,0,Normal
+13f8bb2b-9c21-4131-aee1-eef3bc0cf88b,0,Normal
+40eaca23-ac68-4025-98d5-f62100c04350,0,Normal
+9f32b6af-9111-4682-81c1-ac02893d70cc,0,Normal
+90bef85d-07ec-4608-a721-833edbecad71,0,Normal
+58abf633-84e8-4e22-8706-ff72e9e8cd69,0,Normal
+87c1129f-231b-4680-ac14-108e64a4a48e,0,Normal
+74ead0c4-bddb-4660-8831-210c9c5b8d9e,0,Normal
+65baf406-5fa2-4596-a875-b3a812207328,0,Normal
+7a58ecf6-9b13-4a3b-b27a-53365378156f,0,Normal
+6f2fa03b-7a04-4795-b927-bf0d32b24f73,0,Normal
+9e658fac-3d66-46eb-b991-2e7f8b89e0c8,0,Normal
+62efcd0b-fabd-4057-8ebf-4ea4c960ba1a,0,Normal
+78e4c1ad-8adf-4620-acac-7675c7da1ee8,0,Normal
+7c384cd2-0f07-4f26-b1e3-9383570ee82a,0,Normal
+33d5f226-17f5-4c1a-a5c2-423f022dda61,0,Normal
+70b6a2e6-77aa-4678-a3df-901dc49394a5,0,Normal
+15fb2749-8cc5-4bdc-b0f4-fca4e2443aa9,0,Normal
+9ca1a6ca-efb6-4d59-b829-76350431b766,0,Normal
+47f9b094-3b65-45f9-a14c-0a96f4054f5b,0,Normal
+040d29d8-e737-4236-9466-649256f9ca53,0,Normal
+7a443f19-987a-4fff-a41a-65b9114fe53e,0,Normal
+7c595159-8258-45b3-bede-fde676d7e62e,0,Normal
+11da9a9c-5b85-46a9-8c72-a612844d8db6,0,Normal
+9f83587c-52c3-4467-a19f-f3f287c542c7,0,Normal
+8e322fd9-9f05-410b-9b9c-39fededc1217,0,Normal
+75b939dc-925a-4718-883c-08fb45019a3b,0,Normal
+9c27b40f-9d27-4b00-be43-b7953199783a,0,Normal
+15c93233-9362-477c-8e4d-c25f2e651aa7,0,Normal
+87c025b9-0f2d-45cc-8d7a-bf6a7f817d15,0,Normal
+8ccda516-932d-4f8a-9765-6135776494fb,0,Normal
+77dd5230-6316-4a60-9246-514f556ec185,0,Normal
+37b772bc-d179-448f-a2ba-ab3ebabdc188,0,Normal
+9fc06af9-a9d4-454d-bc5e-22eb2d2d975e,0,Normal
+8c297d04-07e0-406f-82d5-1a223214872c,0,Normal
+7d5502bf-2958-4bc1-a34e-d0b30f36f5fc,0,Normal
+81db3f62-a064-4fe7-a2a0-ead02735e483,0,Normal
+9d3fa3ed-6671-4a9a-8312-f0f44adeff30,0,Normal
+6e0a4d03-07dd-4e0e-b8d4-9b4998500a70,0,Normal
+8ad84aeb-9ede-4983-9a58-9de85a644f76,0,Normal
+62bf0065-66a7-4217-b559-fb057f62c8f4,0,Normal
+9d03edb2-8061-4520-b1b3-14f6930c9341,0,Normal
+57e70848-0cce-456d-90b1-e3f0a206d8c1,0,Normal
+48f6aadb-b69f-45c4-b9e1-186105e770f9,0,Normal
+20e1f3f2-953a-4a8e-b7d3-8db21a4ce933,0,Normal
+8e3b4193-6de6-4af0-a558-b573e1b84ca4,0,Normal
+17a6c2d3-d218-4ef3-99c0-4da163fc9e52,0,Normal
+9d68ba3c-494a-4dfb-bf75-a26bad9413d9,0,Normal
+25be7594-8de6-47ce-80cc-2df7e94d17f9,0,Normal
+79d7a388-6631-462d-80a6-f19ebc52d01a,0,Normal
+7ffe65dd-764b-4e85-8b9a-58c229abacdc,0,Normal
+52c13b33-0eb6-4d1e-932a-0b0fb56e391a,0,Normal
+9fc1c3e2-9648-4795-862d-b3130c8c2614,0,Normal
+51e49fd4-6198-4b96-ac8f-299231671a17,0,Normal
+9dc1d341-d3a7-4745-bd02-6c877d696bf2,0,Normal
+34af7b68-8982-4bfd-bd8a-af266418906c,0,Normal
+8a0db21f-2bf6-423c-ab0d-421f9addd8d6,0,Normal
+90e0bb9c-20a2-4a20-ab79-57ad5c2386aa,0,Normal
+7aeb60d6-d6de-4dbd-a43c-ad7c5f65b2f0,0,Normal
+7c89b40b-7748-4209-bd78-27b4f374ec33,0,Normal
+9f4c377e-8f59-408f-a5a4-d6e4ce2a54ca,0,Normal
+67d27fb3-23c8-44b7-aec5-ed80e9bf6a71,0,Normal
+46c87cda-be22-44aa-9154-549a43ed26cf,0,Normal
+57e10dd1-4c3e-4fce-98c3-5bd2fd1f965d,0,Normal
+9f434de4-5c5b-48c2-828f-8f04a7c51739,0,Normal
+75bcbe7d-2568-4010-a0ce-9de23d4d0b08,0,Normal
+7ad05803-8238-4bb8-bddd-365cc1381680,0,Normal
+7f5c19bf-ea76-4979-8fa8-f750f6550993,0,Normal
+9b241e6e-2846-4308-9533-d16cceb0b34f,0,Normal
+7f11cf49-7b97-4d39-82a1-18411a4599cd,0,Normal
+8c98c399-dc7d-4466-a9b4-fe017b51016e,0,Normal
+83ef0eca-3840-42d2-aef3-e438ec4e2c29,0,Normal
+68d9ff29-877f-4d6f-af4c-c831c7c72966,0,Normal
+22fdcdc2-9d80-472e-b3b2-f5385004c16e,0,Normal
+58d1ec20-645b-4bed-a31e-1f08051a90c0,0,Normal
+89f6abe4-a259-4c7d-a98e-6788d11ee3cf,0,Normal
+9c91bfa8-de93-47b5-bda2-31e7cd643f54,0,Normal
+8cb08a13-17cf-4101-89c7-3ceebd0cad0d,0,Normal
+60ea902b-a46a-446b-8692-c6b803775ee1,0,Normal
+42e817c7-5443-488c-8412-8b2ce2911e93,0,Normal
+80adb2dd-4b99-4c06-9411-d5e80f42c2cf,0,Normal
+71c26956-e098-4026-87a3-11426728094a,0,Normal
+16d8068a-6218-4490-af47-e9ad1c67f007,0,Normal
+18d59c3b-b605-47e0-8cff-60858afa90bc,0,Normal
+66f58805-60f8-4e89-b99c-dd060a33bb86,0,Normal
+51e7b3a0-60c7-4dc1-83d6-93eb441a93d2,0,Normal
+41ae4051-01a6-4b63-bfea-e355ba3c1413,0,Normal
+8fa5d758-4797-4c75-99eb-65502fd35612,0,Normal
+8fa0207f-cc3c-43fb-9a1c-a0475f77e680,0,Normal
+71a17ca6-5e02-41af-9768-6b70349ddd1b,0,Normal
+48b5f206-d246-4b30-abc1-aa640692fb75,0,Normal
+6f9f42cc-9f66-407f-ad89-69ee94a47558,0,Normal
+15f173c9-43b4-43b7-9dde-ff87543b959f,0,Normal
+36fd1a2b-9267-4e60-8eb7-544c498072b0,0,Normal
+85a38f61-752c-4a5a-9a9a-eabc2889bc06,0,Normal
+8b23b2fc-0176-480f-89cc-b63a948469b1,0,Normal
+79ffd214-6464-406a-a78b-5aaa8cc1fe7e,0,Normal
+9c17d2a3-8d62-455e-90b8-5da650837b01,0,Normal
+8b453abb-a8e9-4dfb-8484-69c62b42d1db,0,Normal
+88fc0fd8-9814-48d1-b6f7-830ea7957183,0,Normal
+7bc47a67-f93a-4f3b-82dc-0131ca37d205,0,Normal
+63ffaa0f-b764-4d5c-8462-8935d6389bb3,0,Normal
+9c388222-9984-4394-9039-dea9003ff490,0,Normal
+9d98164c-1834-4fd6-b423-0b3ca79852ad,0,Normal
+8f367106-9b21-4df4-a4b8-968a2f9a6d7a,0,Normal
+7d0c1b59-03fd-4d7f-8c31-cf7a9dd4a141,0,Normal
+9e8661c7-8c09-4b5a-95b2-8f6dcfca821f,0,Normal
+15c262ab-4ec6-4b19-8172-3aaf662e05c3,0,Normal
+31bfce74-d914-4acd-9aeb-1155a3c52ecc,0,Normal
+6c189f10-3da5-4b67-9bc6-51dcf05d4a4a,0,Normal
+7bc20b3f-a8a4-40bb-afb1-140d80d0a00e,0,Normal
+7b5cfad7-b880-4541-9903-0f5cc0c0d6e0,0,Normal
+77ac8942-4ce0-4447-84e8-af5aa5bc3f88,0,Normal
+7efb172c-23b7-4d57-bd57-bd461b9e7ca7,0,Normal
+9fe0022a-4549-4a65-9909-95c686b5c666,0,Normal
+86c14816-f11b-4663-badd-50b8a6abded9,0,Normal
+7fa60e93-a01d-4523-b164-b76cf61fb209,0,Normal
+91fe5edb-3ea8-4eef-8da9-ab3d665dd69d,0,Normal
+89ae6072-d856-4254-bd43-8a625c4483aa,0,Normal
+020fb648-3b1e-404a-a0b4-f25d6b277c1a,0,Normal
+9dbd05f8-87b8-4902-8e3c-86da0690fd63,1,Lung Opacity
+34c83691-e038-4b28-b2c3-7fe99d4783c8,1,Lung Opacity
+9ed655dd-cc93-4bde-be51-804bac051f25,1,Lung Opacity
+53a939bb-ceff-43fe-a013-5b3179dfc804,1,Lung Opacity
+8cdacf7d-d81c-40af-8bea-d107073d0412,1,Lung Opacity
+7fb3c5d0-81fd-46e3-9063-cd8d71831790,1,Lung Opacity
+40b011e6-7d68-482e-b8b0-664a61ebe21d,1,Lung Opacity
+81bbeca6-83e5-41b0-9949-24169a2c8c51,1,Lung Opacity
+31f1be65-da88-4ec2-8c2c-90fabc73c01e,1,Lung Opacity
+17f0a95f-5460-4c36-951b-6f9c8834b951,1,Lung Opacity
+78c9b88e-a134-4470-b161-22e4a698206c,1,Lung Opacity
+38ac304d-c9bc-4056-9d15-e6290c2ca0e5,1,Lung Opacity
+57bffc6f-1656-45a2-9e49-e28d1dcbeee1,1,Lung Opacity
+70a9e4e6-99a6-4f66-92e2-f1c30c714301,1,Lung Opacity
+49c04987-96af-4edb-b560-53c56a357cac,1,Lung Opacity
+7d80378b-b46b-4dbc-a8b5-70982536ea06,1,Lung Opacity
+8b7729cf-8961-452c-8b03-926516ac5c90,1,Lung Opacity
+08ab87a3-886f-4b5a-9818-889337c63d0b,1,Lung Opacity
+8f202a05-d9d3-43c2-aa4b-0ab8939f0607,1,Lung Opacity
+18f349ea-e436-443c-a040-c07c705f9989,1,Lung Opacity
+53d4697b-98ba-4dbc-892e-a602baec576b,1,Lung Opacity
+51e9d4d8-3c7e-4ad2-95ce-22aa2ff7da7e,1,Lung Opacity
+8b8369dc-4085-4e1d-b1ca-5e1de60c15f0,1,Lung Opacity
+7e2b8ceb-9db2-4159-9e63-96d734dd1218,1,Lung Opacity
+9e0e05ef-1c6a-4883-957e-f36f5c59b9ad,1,Lung Opacity
+41bf2042-53a2-44a8-9a29-55e643af5ac0,1,Lung Opacity
+7bca5ce8-2b0c-4fcb-95b5-f43470092618,1,Lung Opacity
+48e340be-50e5-4495-9a4c-2f934435903d,1,Lung Opacity
+7e4e7293-a984-462e-8d9f-c7a30863dae2,1,Lung Opacity
+9a543e59-766e-4da2-82aa-a891682b2793,1,Lung Opacity
+8bcaf61e-7a7b-477e-9618-02c434998ffd,1,Lung Opacity
+6d0d2d29-ba30-40ef-b9a3-822b522ffb51,1,Lung Opacity
+8ab2915f-7b4b-4aa8-85a1-8121483c3776,1,Lung Opacity
+07c99b1f-cf0c-40da-8ea9-8c5c9cd51189,1,Lung Opacity
+051c2709-fbbf-408f-aa19-c869e16a79e2,1,Lung Opacity
+49b96a4d-7bfb-49f2-a31f-932371038652,1,Lung Opacity
+85ae17cb-e7dd-4d77-9bf5-8bccdae0f9a4,1,Lung Opacity
+9cbf0728-d245-4782-8aca-c25c5e8e158f,1,Lung Opacity
+07d8eecd-8160-4f1f-8e26-d35de039cef6,1,Lung Opacity
+8bd092f3-8098-4b44-b0e5-72f8449df38b,1,Lung Opacity
+89b98f9a-d4e7-4234-a047-2e3874155181,1,Lung Opacity
+8c79e5d7-7862-4db1-8d88-062abff2e172,1,Lung Opacity
+9e7bd306-471d-4c5c-aa53-a9d24e0779bc,1,Lung Opacity
+76f71a93-8105-4c79-a010-0cfa86f0061a,1,Lung Opacity
+8a19e3ab-3b83-40d2-8ba3-40906f01c5a4,1,Lung Opacity
+64b36fb9-40c8-431a-abd2-6b9170f52db6,1,Lung Opacity
+29cfef18-40c3-489f-adcf-05bd93765b9d,1,Lung Opacity
+31ce9f98-f5e5-4893-895d-e2c383e76d95,1,Lung Opacity
+56d45b74-a679-4ca1-bc70-822edcf8a015,1,Lung Opacity
+35ab0be2-1772-4ef7-b8f9-45e5e371ac11,1,Lung Opacity
+37abb6cd-4189-4750-bfdf-faf6bad1b233,1,Lung Opacity
+44b62adf-2f05-4c3d-9bde-ec2994668c3f,1,Lung Opacity
+66ab31a6-be10-4f4e-ad4d-b4aeb9371271,1,Lung Opacity
+23f653b7-5388-4213-98c6-418aa9eb980d,1,Lung Opacity
+7ed87a3f-31d6-4a1e-82d9-01bdb6de0c49,1,Lung Opacity
+37c377d9-a4f9-4b58-82b5-42c1624e2d57,1,Lung Opacity
+38be1bd3-9535-4c1d-ad3b-65e8caebfce9,1,Lung Opacity
+7f6f91c5-70aa-4838-bb5e-0461f07ef1d7,1,Lung Opacity
+7cc95413-c3e4-45ef-b047-4021529fbdb4,1,Lung Opacity
+32b35555-525c-41c4-8bbe-44ae86d3ab26,1,Lung Opacity
+8c40a566-8a0a-4d7d-ac62-574c133d72de,1,Lung Opacity
+25c7d4f1-d16e-4fba-9155-8f79a396aa81,1,Lung Opacity
+8a90ffce-3f6e-4d49-8307-0351381be2ee,1,Lung Opacity
+25b15466-0151-43e1-b52a-830905c853d4,1,Lung Opacity
+7d93788d-2fb5-41f1-ba86-477681241879,1,Lung Opacity
+9bb53dc0-28ed-47ed-bff3-9e6cc3c03d62,1,Lung Opacity
+17bb233f-6ee9-4645-92ee-b415499f691a,1,Lung Opacity
+8e64e543-299b-45b5-abfb-deee03fe9736,1,Lung Opacity
+37f70057-7e01-4aae-8940-6712bfe34255,1,Lung Opacity
+91b2ce38-efaf-4476-b77c-4f363d340f11,1,Lung Opacity
+7dc823e0-f7c6-42b3-8035-553aeda2a2e5,1,Lung Opacity
+8a7d2eff-9c77-461e-b50b-b6dac8e54ba7,1,Lung Opacity
+55bf30ae-819a-4d20-816c-d45615df0688,1,Lung Opacity
+09eed5c5-e0e9-463c-b6f7-24e2de881287,1,Lung Opacity
+9e14bba9-48f8-4382-b606-d47030e9b893,1,Lung Opacity
+17dcf534-9163-4887-ad53-18e99fc28aa1,1,Lung Opacity
+9b215f1b-5061-457f-acad-471ca01f774c,1,Lung Opacity
+8b2543f1-89e6-41d2-8ede-ab0f9b797f41,1,Lung Opacity
+8a504f1d-b42c-4328-8571-f4e0a8e0fb5a,1,Lung Opacity
+9e98ccb4-e0b8-44de-acd0-4927030264d3,1,Lung Opacity
+57c7a66f-46aa-40cc-a1fd-67511f5d67f7,1,Lung Opacity
+8f1ebcac-42fc-458b-9f4d-c678698c3bdc,1,Lung Opacity
+8f460d7d-164d-4f3e-b3eb-1c9f0c43b49e,1,Lung Opacity
+8f1e9f08-630d-4ea4-b448-1d465801d7e4,1,Lung Opacity
+72a6910e-c0f2-422e-988b-dcbf1450f0e6,1,Lung Opacity
+7b4f5dc1-3585-4cf8-83f9-39df3101feb4,1,Lung Opacity
+59cdf0f8-72cf-414c-8c16-1140498012c0,1,Lung Opacity
+64dd81eb-6c14-431b-ad5f-520297c62f97,1,Lung Opacity
+83a9ae1b-36be-4a4c-a0cf-00e76a4f0463,1,Lung Opacity
+47cb6d42-b61b-4cdc-b865-b26f2196f979,1,Lung Opacity
+9a1a620f-7089-42f3-aff9-4220286b60eb,1,Lung Opacity
+56f44a88-2d8e-4910-9c41-46684fd1fdd4,1,Lung Opacity
+9c67f8fa-acdf-4c93-b250-cf0c053b47b6,1,Lung Opacity
+9f9e35d3-2032-489f-8729-474a160fa176,1,Lung Opacity
+21eca20b-515e-4f51-95e3-c5721e1fd6a1,1,Lung Opacity
+7efe1069-9223-445f-a8d5-64b5a35438d2,1,Lung Opacity
+88dfac4d-30d4-42fe-9122-82246ecee401,1,Lung Opacity
+8fac10c1-1b23-447b-9169-ea50cae270c2,1,Lung Opacity
+08f580ca-6c0e-47ca-9759-851b3c0bb397,1,Lung Opacity
+56dd1ee4-9568-4763-9a1f-36b6df629329,1,Lung Opacity
+6e66dd4c-d183-42c7-ad77-32abf6ca9760,1,Lung Opacity
+9c48a4fc-de51-4ec0-a6e8-24995708ce92,1,Lung Opacity
+9f2cf186-cae2-4b29-8312-d20cd1df7d25,1,Lung Opacity
+8dd9cf58-1874-4592-b5aa-f5fd962337fd,1,Lung Opacity
+09b0df7c-90bc-499d-a7c7-5474199da4e6,1,Lung Opacity
+76c091fb-7149-448c-bf1d-ae3320317b33,1,Lung Opacity
+31a5e26b-48ea-4bb2-a0bc-8b2dbd234f0e,1,Lung Opacity
+8c68ceb7-2d5c-450e-bfda-052b862de063,1,Lung Opacity
+76cc4621-8f68-4394-98b4-1677b6314cbf,1,Lung Opacity
+81da1196-4ca8-4c29-b0cf-6c6cf6386a6f,1,Lung Opacity
+65b87566-709e-4b0f-b4bb-55020515f6e7,1,Lung Opacity
+33f0fb8e-35b4-4680-8f22-990a36899bfa,1,Lung Opacity
+7a477b7b-f2d2-40ac-a20d-661887491d6b,1,Lung Opacity
+9b90c3f5-5126-4ef4-b109-244c88676697,1,Lung Opacity
+61ac1cd2-a064-4983-8abb-9c9c06cfded8,1,Lung Opacity
+59aa41cb-ece4-46c3-8ded-a26ed0284271,1,Lung Opacity
+75dbc949-4634-4f9c-b3bb-a8c03747e9e1,1,Lung Opacity
+6ea77647-dfcc-46bc-b15f-d41dd2349037,1,Lung Opacity
+74a08fcb-fc92-4b2f-9301-3602dbaf0a41,1,Lung Opacity
+32bba2f6-0701-4646-87cc-9ddc27439be4,1,Lung Opacity
+60c027e6-b1fc-4064-9e9a-2301d520a19a,1,Lung Opacity
+21dc80a4-e6b7-4cfc-9463-3fc2f660833f,1,Lung Opacity
+10f3bffb-409e-4d8c-849a-f11144da7c3e,1,Lung Opacity
+85f49d66-c50b-4f89-be34-2aee655583b3,1,Lung Opacity
+070c921f-171c-420c-915b-e49e3f600c38,1,Lung Opacity
+75cf69a5-bdc1-4ef9-8937-2abad5bec289,1,Lung Opacity
+31ea34d0-7ac3-4069-85ce-641bb524ec63,1,Lung Opacity
+7c142fbc-8cd2-4b09-a687-c0253a2a3b06,1,Lung Opacity
+8c8a3a36-3c8e-4a19-9821-cc7467d962ee,1,Lung Opacity
+6ce8af4e-7d9f-4dc1-9caa-7b06b72ed863,1,Lung Opacity
+080f2b35-fcd5-473e-864b-a7dea3054cc7,1,Lung Opacity
+9ec6e281-84bf-4b6b-be0d-0ccd279257cc,1,Lung Opacity
+32f02701-5caf-4d1a-8293-861b33c20908,1,Lung Opacity
+90dc43af-fe27-4f49-92c3-969de5551b5a,1,Lung Opacity
+50cb1cac-baba-4a4a-bad1-d12cee21b2ca,1,Lung Opacity
+36d7ebd2-a4e5-42d1-bde0-c7699da0b152,1,Lung Opacity
+48e264dc-d8d4-4e82-aa62-ed0174d321ea,1,Lung Opacity
+39b06cc3-1e49-4459-bb87-b8b69bbe74d7,1,Lung Opacity
+6f0d2ff9-c0dc-48c3-a944-1f18dc185e1f,1,Lung Opacity
+8aa93e86-e189-4412-ba91-725813f54b56,1,Lung Opacity
+30d44656-0af9-4870-b43c-f83de6cd8f2e,1,Lung Opacity
+17f68ac3-2385-4b13-b8c0-66ba8b343205,1,Lung Opacity
+72f79a49-6208-4253-9094-8081308caffb,1,Lung Opacity
+6fadce8d-3ee4-4f94-b05f-e6f0bc531c6b,1,Lung Opacity
+8eabc9fc-174a-4019-b8f2-d67bd6013b47,1,Lung Opacity
+68fce9ea-3122-49bd-8968-85e8f9315c83,1,Lung Opacity
+9c363f6d-ca24-41da-ac87-52bd65884df0,1,Lung Opacity
+18ee3d5a-1d35-4f91-bef4-da13e40c4935,1,Lung Opacity
+8bca4dca-cff5-4d7b-bcd7-e303c59c3c6a,1,Lung Opacity
+13aa11f7-b15f-47d4-94c1-4ded9bc8ab16,1,Lung Opacity
+8baa988a-3db3-4abb-8824-5532a4a020da,1,Lung Opacity
+8eb51db4-ac8d-4a83-b071-53fce028dd27,1,Lung Opacity
+71c99471-4012-425d-b52d-17f161aa1262,1,Lung Opacity
+72fd2587-d327-4e42-9e18-03479b1a18f9,1,Lung Opacity
+9b4ecc3e-5499-4d0f-a218-0dc17aa963e2,1,Lung Opacity
+48defac0-fab6-4c3f-9d1a-0ba441d599ec,1,Lung Opacity
+6f5859fe-9eaa-4a4e-bb4c-217596812fef,1,Lung Opacity
+32b9ab38-2dc3-471b-87d8-4a67f49bfb7c,1,Lung Opacity
+72dc0bc2-8c6a-4214-b06f-862e9e8444bd,1,Lung Opacity
+8c2f692c-da4d-41d8-9e6d-c558cb5ac6e0,1,Lung Opacity
+18ce990f-bea9-4174-a6a2-8f61c4517b24,1,Lung Opacity
+70a2c018-870c-4a1a-b3d3-d2647df5d30e,1,Lung Opacity
+6ec8cf52-32f7-4995-91d2-07b4d6bd9d1f,1,Lung Opacity
+36f8833d-6bec-4307-af23-3908684ee79b,1,Lung Opacity
+28ba0617-0cac-4198-8b8a-c35fde545ace,1,Lung Opacity
+8f0500c9-dcdd-4c0f-8ba5-452c0af5fc02,1,Lung Opacity
+50f7689c-9b02-4553-b96c-000d70d45d50,1,Lung Opacity
+81ebe1ca-04bf-413e-9f69-ed7ee39271fb,1,Lung Opacity
+9efa04ab-254a-4047-8f2f-91e5fe93062f,1,Lung Opacity
+19a2b39a-60ac-4412-8e17-c69d1336538e,1,Lung Opacity
+6ce856cb-8c76-4ab6-ae18-d1afea549f94,1,Lung Opacity
+9c6b1f79-c2e8-497a-88aa-34af955ce666,1,Lung Opacity
+18f84176-38fd-4c45-9054-1ee74075bb99,1,Lung Opacity
+8d48694a-f998-4043-bc98-63a3c18527f2,1,Lung Opacity
+063fed6c-4ecd-4a74-8f0d-c7a906a3afa4,1,Lung Opacity
+7f0f9abd-a95f-43d7-9d27-d15926e055d9,1,Lung Opacity
+19add6b5-7856-415a-9a44-e2bfda767339,1,Lung Opacity
+8bb961eb-7baa-4bcc-b92b-bce2538f7cf6,1,Lung Opacity
+32fbc636-5413-419b-8539-6e6a7cca9f4b,1,Lung Opacity
+8e2b2c4e-18b8-4a78-8817-b1e8a1a5f32e,1,Lung Opacity
+17da6531-1b17-43c8-b052-c5e75b582730,1,Lung Opacity
+56ca817b-e17d-4b2b-95c8-d544a7786124,1,Lung Opacity
+7fadaf95-e9fd-46eb-a96f-5d06326690b9,1,Lung Opacity
+10f2cb81-ad90-4857-a2f7-18e7d8f66907,1,Lung Opacity
+8fb744d3-d002-4b00-ab8c-fe96d252e1e5,1,Lung Opacity
+7e68dd71-1e3e-4fa6-80ea-fa2a226aa06e,1,Lung Opacity
+9a1fe07c-88c3-4ec2-9713-09d3beaf9830,1,Lung Opacity
+39f08b1e-46f0-4463-ab20-f72aac165d83,1,Lung Opacity
+29b9a5ae-56e4-4e15-a78d-cbaeda0c276a,1,Lung Opacity
+08f17660-dc61-4a5d-b6fb-10dacc1e20a2,1,Lung Opacity
+37f17069-62ce-42ff-9fa4-d6a1056bd075,1,Lung Opacity
+6dc41591-33b0-4feb-a809-95bd1620f648,1,Lung Opacity
+43e51c0e-1a39-4476-bb12-c04d89783b8b,1,Lung Opacity
+23b10103-d1f2-4180-896a-efde9c4ad10a,1,Lung Opacity
+80ef2532-7497-4e5e-bdcc-d97da06da0b5,1,Lung Opacity
+6dffc01a-6230-40c0-aa0d-196ce0c995bc,1,Lung Opacity
+62ce6e7f-e6f9-400f-81aa-1efd9301e256,1,Lung Opacity
+6e73017c-4e3a-499b-a597-4a797bb179de,1,Lung Opacity
+15b66169-1cbc-40a5-bbd6-3acbad9f6445,1,Lung Opacity
+39ce47c6-a221-4399-8ac3-21b0b4a323f6,1,Lung Opacity
+27fa7496-e222-4016-8d1a-5a8dd4db52ed,1,Lung Opacity
+8d76ff2c-da0c-49dd-95cd-21d753f0495d,1,Lung Opacity
+77bcb2f3-2dfb-4ed7-b88a-b21ad2c87df3,1,Lung Opacity
+38b5b90d-6f8c-4470-8d45-b83e5dff6a4b,1,Lung Opacity
+7e2246e4-8412-4216-af50-7ae8c232f9b9,1,Lung Opacity
+6c7865de-dd67-4785-9234-a3b80e376360,1,Lung Opacity
+9d7688a1-8de2-414f-ab31-acb03992c952,1,Lung Opacity
+77f96630-7a12-423e-a4e5-a5c5db11fd8f,1,Lung Opacity
+6f2b836b-d150-45cd-ad9d-2ba6a6d4a508,1,Lung Opacity
+60a47ebe-6e62-4691-85cc-d45a27aaacc9,1,Lung Opacity
+6d6ee99a-1458-417a-a97f-fa58e67f0605,1,Lung Opacity
+74bf0245-0e19-45d6-9f31-65eaff09fb8a,1,Lung Opacity
+16fff742-c937-4b49-b7bd-b6d9f7b75847,1,Lung Opacity
+6d0b86ac-4d99-4a45-8558-20de59ad39b0,1,Lung Opacity
+8d4da897-7d1c-4d08-a5f4-f99092face76,1,Lung Opacity
+70d7f4df-5497-4205-a36b-e47b58145fa2,1,Lung Opacity
+8cd4d1a3-e2ac-4475-9a06-33bdaa9876f7,1,Lung Opacity
+63daff08-6af1-4f59-b438-773c688af1ee,1,Lung Opacity
+8d0e17f0-014e-4e69-a2f5-bc08ef148dfd,1,Lung Opacity
+66fbe46c-488b-4571-9c74-ee8742f09ccb,1,Lung Opacity
+89e4a086-64bd-4111-8aaa-e7954129b38a,1,Lung Opacity
+084aa98a-91aa-45d8-aa52-4fad8344b0bf,1,Lung Opacity
+14cc479c-1385-46a1-9559-638c7da6f02d,1,Lung Opacity
+8ae596ed-a849-4e0d-acf0-5173e0df0d33,1,Lung Opacity
+025d196b-cfa4-44a5-9e31-0f73dc3b318f,1,Lung Opacity
+9edd183b-ecc3-433a-9669-f891d34f8490,1,Lung Opacity
+8d4ddcd5-75ce-46b9-acba-f8c7552603df,1,Lung Opacity
+51ea5b97-a5a2-4ba0-9090-b85214c43c04,1,Lung Opacity
+6ca9f96b-f164-4022-8c4d-28eed6214c4f,1,Lung Opacity
+09ac8fc5-e8ed-410e-b167-3abaf28f0e2c,1,Lung Opacity
+8b0cf414-03a7-499c-a080-cdc52003c84a,1,Lung Opacity
+8d1a4fe3-329f-4eea-a5b7-953d617a74fa,1,Lung Opacity
+44da3869-4815-4f7c-9350-a396d9961443,1,Lung Opacity
+35b69e13-ffe9-4034-8d6c-32b5ad8e8b1f,1,Lung Opacity
+7f29e031-874c-4ea2-9f7f-edc056cb5e83,1,Lung Opacity
+67b858ef-f3ff-4c13-b473-3d8ec8ef889a,1,Lung Opacity
+73b46983-7780-4d82-874a-d9255dd639cb,1,Lung Opacity
+7dc00dd4-ad6f-4fee-9e47-3f2b4b88d3ea,1,Lung Opacity
+56a9a226-789b-428e-a1bd-303f4d7a2f1e,1,Lung Opacity
+8cb6fe1e-ed23-44af-9a1d-85fe2bdb106e,1,Lung Opacity
+79e66b5d-e740-4fea-b9be-8cb2c75fd375,1,Lung Opacity
+91fc2006-9134-46f4-819d-24893059183d,1,Lung Opacity
+7c1d3e58-174d-450f-9f19-caad0cdce430,1,Lung Opacity
+71a40b76-1525-460e-88e4-8ecdff621e5f,1,Lung Opacity
+37a40c9f-fa3d-4819-85c0-531d0ba6b991,1,Lung Opacity
+8aa0828d-eff2-4791-a38e-37c3f533f4c0,1,Lung Opacity
+9b6f8882-b59f-4a4d-8f48-b3f355fd70b9,1,Lung Opacity
+7d3b3dd0-2fa5-43dc-a84b-673bc0eebaa7,1,Lung Opacity
+9a970136-ec7d-430f-9a70-c873fe64eddb,1,Lung Opacity
+6c6483ba-b672-402d-8d8a-10452b1e1387,1,Lung Opacity
+44db1d69-388e-4268-849e-852c1f092a01,1,Lung Opacity
+72de59ee-6a34-42d7-8379-66af5f507bbc,1,Lung Opacity
+33e18761-b2d9-43d1-a9f4-b16a99a2664e,1,Lung Opacity
+9e6239f2-9352-4bad-a19a-22538ddd0e27,1,Lung Opacity
+41ad1f3d-60ec-425e-aa10-5833893049e1,1,Lung Opacity
+8da6abd4-8940-4696-bc43-6f0891cb7493,1,Lung Opacity
+86ed8bcd-55a0-4b91-8073-0cd11b77c907,1,Lung Opacity
+8a283d3e-888f-4b6a-ae13-200b21f9e69a,1,Lung Opacity
+21b97415-1275-4483-9705-af9174fc2b4f,1,Lung Opacity
+36ab4430-59ea-442a-9968-9329b3c93954,1,Lung Opacity
+9a30433a-c79c-4f15-8be7-26adfa92943c,1,Lung Opacity
+29b0895a-a35b-4681-9706-71bf3c50f857,1,Lung Opacity
+8b3ffca6-7869-474c-b397-58e089dd09ab,1,Lung Opacity
+7d6b6af5-80ec-48c7-8efd-c11183e16280,1,Lung Opacity
+56a60039-bf00-44ea-aaf2-ea50b68c4dbc,1,Lung Opacity
+9d5a35ff-4644-4f75-91cf-4ed3142af182,1,Lung Opacity
+31e2cf57-392d-4fdf-97ce-69a2da281eec,1,Lung Opacity
+29bc3aa5-938c-4afe-8a7b-50ebd2cb5621,1,Lung Opacity
+86f92091-0f8b-400e-9a13-f3d61ad724a5,1,Lung Opacity
+08e84251-b9cc-47e7-9486-be7becdd1d84,1,Lung Opacity
+09cdcb9a-3768-4403-a85e-37a65711aec4,1,Lung Opacity
+90b2b94e-efa8-4ff7-98e1-86ea3e33b575,1,Lung Opacity
+9fa17c26-8aae-4dd6-af8a-5750f042adf9,1,Lung Opacity
+9ebc1edb-315f-4f0f-bc9b-dfa933bc67d3,1,Lung Opacity
+08ee8fda-45f1-4f46-a5ac-315a8d4dd196,1,Lung Opacity
+75ca14eb-205b-4ffa-8ac5-fd48aba8dc11,1,Lung Opacity
+31ba8a38-bc46-4208-9225-f4a6290d7966,1,Lung Opacity
+66d6805f-88d7-4f0c-b7c5-7a702c3bd70b,1,Lung Opacity
+8aaeb451-26b5-4192-9a82-1d7eded2e363,1,Lung Opacity
+9dcc61a1-27d8-4ad3-9b8b-6af5bf82b588,1,Lung Opacity
+31a115d1-ad82-4fd8-be3d-76d918338afa,1,Lung Opacity
+65f2119b-0e72-4f6e-9ec6-194f56b5b07d,1,Lung Opacity
+32a9a619-a589-47b7-8eeb-7f341cd4e0d4,1,Lung Opacity
+9ee3b37b-f1e7-4b02-8f8f-a8af4ce3990e,1,Lung Opacity
+47f2c736-72d5-4897-b0c7-7119f0fd88c7,1,Lung Opacity
+9d021f29-5ab1-4713-a377-3cd80baaa477,1,Lung Opacity
+019d950b-dd38-4cf3-a686-527a75728be6,1,Lung Opacity
+17d34b01-a492-4764-9ee7-1403ed7a3f97,1,Lung Opacity
+51c42643-1a55-4d9f-b9cb-1fd6846b22d3,1,Lung Opacity
+28fa453d-027a-4569-9e22-7814e7b74f43,1,Lung Opacity
+7c9c96d6-47f9-4ab5-ad10-9be7371ac649,1,Lung Opacity
+20ed5a77-bb84-4c95-b126-714bd59cdfbf,1,Lung Opacity
+16eaa539-922b-41c1-95e4-afc569bf818f,1,Lung Opacity
+62f42357-5ae3-4eed-a5b2-f189b545e579,1,Lung Opacity
+73d61528-0457-4796-9ccf-6d23f76bdd73,1,Lung Opacity
+18e76660-3742-44d3-94b5-62f1f7b027df,1,Lung Opacity
+9e2df0fb-8488-4301-9e4c-8ca2457fca54,1,Lung Opacity
+40fe04af-77d2-4c36-80eb-043568abdbf3,1,Lung Opacity
+71a96026-101c-4da6-a576-60cd288b9733,1,Lung Opacity
+8f88e942-6de5-4c75-96eb-edff7ded7a8d,1,Lung Opacity
+40f57a2e-1b3c-46fb-9350-558e34b8f4e9,1,Lung Opacity
+22c13a41-b046-441e-adbf-ed77104b6249,1,Lung Opacity
+78b4b710-15b7-4ea3-b761-c2371594cbf1,1,Lung Opacity
+9f377ef1-a9b4-409c-8e6f-94199ac19a75,1,Lung Opacity
+46c629c3-b58e-4b25-bedc-c8aabd9b5ad1,1,Lung Opacity
+77e922f5-6c41-4885-9e1a-f5e50c24d2ca,1,Lung Opacity
+38ca6aad-7cff-4616-8d1a-0ef485eb0eb0,1,Lung Opacity
+38dee80a-f2e3-41f4-8a72-1f89f4a9c003,1,Lung Opacity
+56f5bc59-c8a4-4cca-85b9-7b704532b3bd,1,Lung Opacity
+17c3519c-2700-4357-87d4-94f0fb4f7bbe,1,Lung Opacity
+15de0e36-aad2-49f5-b797-dba25cc0c500,1,Lung Opacity
+35f287e7-12d7-41f4-a5e9-711086bd031d,1,Lung Opacity
+8f8feef4-b211-4d70-83eb-cef152569c34,1,Lung Opacity
+6e5571f8-ebf5-41f3-88e3-2e78a6dd5f0f,1,Lung Opacity
+76cee8c3-d2a0-47c8-9755-b65d3c152134,1,Lung Opacity
+85fde190-a997-4f2c-8378-61749288bb46,1,Lung Opacity
+50cbc243-6654-4b10-b063-95b939f9eeca,1,Lung Opacity
+31fde4e6-d2f5-4467-aa7b-e6bb2e2738d1,1,Lung Opacity
+17a5ce04-809a-42ed-9e58-100cfb33de7a,1,Lung Opacity
+085a25eb-1ebd-4bf1-b320-7833e7c37553,1,Lung Opacity
+88d25c7b-029a-484e-b860-284e164422cf,1,Lung Opacity
+9a1fd0e4-262e-4856-85ba-88faf8b88726,1,Lung Opacity
+17c15be0-a3be-49a4-a923-955ff5c962b2,1,Lung Opacity
+7f957ae7-0d22-47c2-8c41-ecf5aeccb1f0,1,Lung Opacity
+14b2868e-e0fc-40f2-a54e-609bf24da493,1,Lung Opacity
+09dc577c-4219-45cc-9d01-6b46978927a7,1,Lung Opacity
+53da51f9-d894-4a24-9d1c-513b6c1433f8,1,Lung Opacity
+8bd6bfaa-af66-435f-95c3-99c9f5e7074b,1,Lung Opacity
+9f2e86d5-cf74-4c4f-84f9-c9e842c8ef0d,1,Lung Opacity
+8fcccb09-858d-4e00-9d3d-09f499477fcd,1,Lung Opacity
+6db32359-5e81-4f10-b509-5c55e1f27654,1,Lung Opacity
+040a0743-f663-4746-8224-f0e3bacc7ba5,1,Lung Opacity
+8ace1a2f-7c08-4bc3-88dc-50e2ea032056,1,Lung Opacity
+8aa2f1cd-a9f5-4f10-8dd7-1d40b2fbaf50,1,Lung Opacity
+13bf28d4-fa19-4ba0-966a-938f676d6d04,1,Lung Opacity
+39d6260d-397c-46cc-bdac-c8e908a91f6e,1,Lung Opacity
+6c917d96-f4b2-4c0c-b4dc-fcb399cfcb87,1,Lung Opacity
+9ed27b99-3235-476c-a752-abdc005fb46b,1,Lung Opacity
+31bac031-0b6b-408f-8acc-1651bd777dc0,1,Lung Opacity
+7ef28198-53a4-408e-8a54-1d421c97edba,1,Lung Opacity
+83d25ba1-ba1c-4d32-b505-5cf0cffeff4c,1,Lung Opacity
+83f0d9e7-520b-41ee-a7c0-f93713784281,1,Lung Opacity
+36c67a1f-c782-4fae-b8d4-092bc51c6b05,1,Lung Opacity
+9e9cf557-f329-43ed-8095-dc66bc667c28,1,Lung Opacity
+91e5caec-93a8-4361-abbe-22fa1bd60c6f,1,Lung Opacity
+7aaba35a-c23c-4cac-918e-5b94bec6b827,1,Lung Opacity
+8a035cce-8090-4ded-a2d2-a2bbacd88cae,1,Lung Opacity
+9edc8604-a965-4eb7-a5d0-61df8a9ae45d,1,Lung Opacity
+7adb12c0-b1b2-402e-9c58-5a8873eef61d,1,Lung Opacity
+84c7222e-0f68-4de6-9f85-9e3fd1089f79,1,Lung Opacity
+8a233483-8ab2-4cc5-b32b-20fe40cc5d77,1,Lung Opacity
+32b0d04e-72fd-429a-8f71-6d1089e24415,1,Lung Opacity
+9dd62ca4-f07b-4843-97bb-a69b7bf8d327,1,Lung Opacity
+34fbff70-fa6e-4709-ab07-17f739fce394,1,Lung Opacity
+8cd0b312-ea6b-43c6-b637-ccba125ee5cd,1,Lung Opacity
+9c3ec0a7-6816-46e0-b797-8412bacea535,1,Lung Opacity
+75e9b334-1789-496b-9006-8adccedcd7e4,1,Lung Opacity
+6ed32587-0518-4b4b-95e6-a4b0651b1a6d,1,Lung Opacity
+9fd4b2e7-d443-417a-8436-b5921152ddd7,1,Lung Opacity
+09bfe52b-201a-435a-b04f-ada40a64b5b5,1,Lung Opacity
+34be1f4b-2863-425f-9f8e-6dc21579575a,1,Lung Opacity
+36da2e3e-cd74-48f5-89bb-00cd186f4de9,1,Lung Opacity
+25d34f4c-7ebe-4fb7-a609-f0d98f5b06c5,1,Lung Opacity
+049d7317-5a8b-4fc4-b81f-159fe6b45a92,1,Lung Opacity
+39ced0d0-246c-430d-9bea-efc60bfa487c,1,Lung Opacity
+35a379c4-1e56-41f7-8a25-a1c2e9b88464,1,Lung Opacity
+8dc8e54b-5b05-4dac-80b9-fa48878621e2,1,Lung Opacity
+52c8dcfc-eb27-449f-aeda-b14412989a4a,1,Lung Opacity
+012a5620-d082-4bb8-9b3b-e72d8938000c,1,Lung Opacity
+15cdd2b4-0fb2-482c-92ac-a640e94eccba,1,Lung Opacity
+23aa3daa-1283-4144-9299-6e4ffab7a8f4,1,Lung Opacity
+9d93caf3-5af3-48a0-9a6e-23bec560da26,1,Lung Opacity
+22c1b139-cb5e-41cd-83fd-7e06d6f4038e,1,Lung Opacity
+7c6ddc4e-9859-43a4-bb33-33e9efa42685,1,Lung Opacity
+55d5a0b4-ff06-4c41-8aee-d3d49febd027,1,Lung Opacity
+8c2aa2bb-ac88-4f14-a322-72d7e23749e8,1,Lung Opacity
+73b9e53d-0501-4d0e-bc35-9eab24af5551,1,Lung Opacity
+26d622c4-c7ec-4952-9210-7b2a2144cb79,1,Lung Opacity
+24dba8ea-22b9-4a3c-84ce-6bafeab8e6d1,1,Lung Opacity
+9de4153d-5383-4dc7-977c-e064fb2734c7,1,Lung Opacity
+38c5dfe6-dcca-4bfd-85c1-f3868ab37c6a,1,Lung Opacity
+7c086e53-4bad-4bc6-9ff6-292614b69e07,1,Lung Opacity
+32aeea3d-b01e-421f-9094-d4fdd87e85ac,1,Lung Opacity
+7ac15ebd-be55-4c7a-9035-34645d0cc1fd,1,Lung Opacity
+9e149c3a-0dbc-4d4d-a7f6-939c4e4d8688,1,Lung Opacity
+17ec1772-41a6-4bd6-a2a0-b9d45599eb28,1,Lung Opacity
+8a6eb7c9-81ff-43c3-81d8-85922e96507e,1,Lung Opacity
+16f580c9-9242-4535-8fb6-a1724f4bbf34,1,Lung Opacity
+6e01cefa-becc-4ad7-b8fb-c8172fc9e7da,1,Lung Opacity
+9dbb7a32-14df-40ca-871e-410111c45c05,1,Lung Opacity
+6f964e55-2f17-4361-b6f2-3af8e5d6e55a,1,Lung Opacity
+83bb8d1a-8486-4ee9-885d-17ddffde40fa,1,Lung Opacity
+86e9848d-dd57-48b4-b016-5b1447fdbd58,1,Lung Opacity
+42c53ccc-0051-4682-83f4-9c1bb3cc175a,1,Lung Opacity
+9e310044-aadf-4584-871c-b0db5fc0982e,1,Lung Opacity
+47ec1b70-a18d-4c98-a313-4999a4059742,1,Lung Opacity
+020a16e3-baf9-4cf0-859c-c79b5253d717,1,Lung Opacity
+90b1ce86-6956-4957-a33f-280c1354db0d,1,Lung Opacity
+34e19eb5-78d1-42b9-bc47-b043d97feefb,1,Lung Opacity
+9a9cec58-b096-4661-8a89-f536aa33adcd,1,Lung Opacity
+32bac08d-957e-44e0-9c11-26657e24170b,1,Lung Opacity
+15df7a1f-a2a4-4d5e-8771-3280fa1184c3,1,Lung Opacity
+07f78db5-7d9a-4ba0-a00f-02c36953020f,1,Lung Opacity
+31d565cd-7b80-48ab-a86d-c5aaec5b4505,1,Lung Opacity
+91b2dbb3-48bf-46fe-8d23-e74580133cd3,1,Lung Opacity
+9f3f5192-ef06-4085-bfbe-17ec62087fd4,1,Lung Opacity
+6f402f79-f774-41bd-b722-6319665ee388,1,Lung Opacity
+35d5dba1-22ee-4f68-b28f-bd16ae96ae00,1,Lung Opacity
+39a6f9ed-168b-42ee-bc90-890a9ee1f3b7,1,Lung Opacity
+46b861c5-844c-40be-b390-63008b567261,1,Lung Opacity
+8c10567b-8e66-4f35-bc42-d2698469e586,1,Lung Opacity
+9e43a65f-f310-4cb0-a645-8ea52d98f88f,1,Lung Opacity
+6f558e12-6030-4774-a18f-e7e7f5618bdb,1,Lung Opacity
+36bd8ee6-cfb2-48ae-a57d-dcea7ba8deec,1,Lung Opacity
+56d96f1b-0a2f-40f9-8d6f-dc2744ba04af,1,Lung Opacity
+9f9e7267-220a-43f8-b222-9a330b08957a,1,Lung Opacity
+14fb269f-0b01-43c0-ac49-74f8394a6353,1,Lung Opacity
+48eb6bcf-ddda-49f3-9f80-5a7a11b5bccc,1,Lung Opacity
+34aca5a7-7786-4060-afea-cf31d8fc05d6,1,Lung Opacity
+6f47bae9-705f-41c8-8a28-d5cf88927b0e,1,Lung Opacity
+9dde630b-1f95-46e6-bcde-117eee4c7283,1,Lung Opacity
+87c837b2-2bcb-424f-9ba3-c49aea7b3860,1,Lung Opacity
+7fb3e6fd-596b-41e7-815b-b2be3f856184,1,Lung Opacity
+82b9a505-f0ed-4bdd-a3d8-be9b13d720d7,1,Lung Opacity
+32c41ed0-6704-465c-94d3-3073b9b4415e,1,Lung Opacity
+9bf4af74-aba7-41ef-9606-b19bf8526a72,1,Lung Opacity
+55e3d725-ec64-492d-81f4-b8caa6c4c539,1,Lung Opacity
+63a260ba-f241-477c-9319-74f01d50e335,1,Lung Opacity
+36c3ea72-267d-4eb7-a0b2-a3e34acd2d07,1,Lung Opacity
+30f2c879-2104-45e4-acbd-6284f7a62d35,1,Lung Opacity
+33ab4fe9-ce46-41c0-9074-c7ef83765af7,1,Lung Opacity
+49f0fa25-89cd-41a7-9c70-4d7d8d9be572,1,Lung Opacity
+66dd2ba0-b107-4261-8acd-6a6a782f1d5f,1,Lung Opacity
+9c025c17-e81d-4e8a-b466-01a4d1c0d553,1,Lung Opacity
+89e42055-203e-4f3e-be86-d234c067ae4f,1,Lung Opacity
+35ebaf46-2c58-46c0-879c-78cc3e49876c,1,Lung Opacity
+8dbe2174-b173-4e56-be9c-a2a1c29c0919,1,Lung Opacity
+9ee07fd5-612d-4a33-89a6-12fa8ce9bb48,1,Lung Opacity
+8a0d16d4-5824-4bd6-a6b9-987e2bf71f3c,1,Lung Opacity
+16b79bed-11af-493a-994a-294b21d34c88,1,Lung Opacity
+24bc6cbc-3ed9-455a-8fbf-f106ce3e1e59,1,Lung Opacity
+51bccfa7-c788-4b2e-b5e6-17db32b1009e,1,Lung Opacity
+19c705ea-6af7-48f2-a2e7-f500ef840280,1,Lung Opacity
+72dfb20b-bace-4888-85b5-22646ca74a28,1,Lung Opacity
+9ca9ffa9-4810-4ed4-b919-39b2315ed461,1,Lung Opacity
+77b4e9ec-9002-444f-b3a5-9e5ab9dacaa5,1,Lung Opacity
+9cde0ff6-095f-4ac6-88a8-c9ffc4676230,1,Lung Opacity
+15f49c72-0702-472d-aff2-4582682392f2,1,Lung Opacity
+23ca0450-4138-4e7a-9489-0f5b6a91031d,1,Lung Opacity
+077ff78d-27ef-49d4-9e8e-00e458844a3e,1,Lung Opacity
+9e6eb4fa-abd5-40a7-bd06-5ca016b16021,1,Lung Opacity
+39d69ac2-14d7-4659-af55-125893812ad8,1,Lung Opacity
+34fb2e85-9588-40b8-acde-380c68c7afa5,1,Lung Opacity
+67b8ef8a-5285-4eec-88c8-8f4fe53f0f6e,1,Lung Opacity
+09afc58a-053c-420e-b379-e331aec15a7f,1,Lung Opacity
+8cd0ae94-29a7-4c44-a95d-ac1415018644,1,Lung Opacity
+65c77a9f-d874-47b4-83c8-3468e5100908,1,Lung Opacity
+55bf665e-e53b-4320-baa7-4fdaa54447db,1,Lung Opacity
+8f0e79ea-5db6-4a83-9886-c7d58f5f4825,1,Lung Opacity
+7d5f828f-5c6a-4898-a64f-8364339f35cd,1,Lung Opacity
+47ba820c-c63e-4efa-90af-7b88e6741151,1,Lung Opacity
+47ec2841-0ef0-4fa0-8678-732fb8d23db6,1,Lung Opacity
+16d8d1b9-1430-4043-acb3-d3938a354028,1,Lung Opacity
+13fce2c5-6834-485f-8280-c3b0c1b952b5,1,Lung Opacity
+8d469ff7-e46f-4102-9e95-fdd63753b34c,1,Lung Opacity
+73cb75e6-0cef-4f7a-9c8d-cc9cc4eb0fd7,1,Lung Opacity
+38c31493-fc1c-49e2-8e16-88abd447dcfe,1,Lung Opacity
+8fdda05d-cfd6-4a9f-bc0e-cd4f542a8c0d,1,Lung Opacity
+67bc7433-4582-493a-af6b-82d0383d9c32,1,Lung Opacity
+17e95c76-ae2f-4ad9-b713-08b617d3c9bd,1,Lung Opacity
+88c25715-03f5-474e-9cee-5ad1f7beb4ce,1,Lung Opacity
+57a3b6a4-4b5d-4436-b526-275ba2586b46,1,Lung Opacity
+8cf6c451-dd08-4054-a52c-743a4236a058,1,Lung Opacity
+9de7304a-bda3-4aa7-8002-c7b1b662745d,1,Lung Opacity
+55bc511a-5207-4316-b23b-d7a78a47737f,1,Lung Opacity
+7c3c2830-d863-4804-b172-e5d435e780be,1,Lung Opacity
+34aba493-c3b3-49db-a2fa-b65345248969,1,Lung Opacity
+7d674c82-5501-4730-92c5-d241fd6911e7,1,Lung Opacity
+72a2d10b-cc88-433c-b988-8013f7530d99,1,Lung Opacity
+9c28904a-278c-44ad-b4a9-7f5bc3ae58a6,1,Lung Opacity
+37da4826-2d0a-41dc-8a81-720bef416a37,1,Lung Opacity
+91c00a0a-b2fc-446c-930a-0567100f54e7,1,Lung Opacity
+6dc76e37-3793-4ef1-b0ae-e6fa2335e139,1,Lung Opacity
+36f22c61-5bff-4583-8269-35d25b6bb2c4,1,Lung Opacity
+36c6e858-3acf-46df-8b0a-9b452885f85c,1,Lung Opacity
+41ec1c4d-4c6d-41be-a305-bb43da76ac27,1,Lung Opacity
+9acc3015-cffb-414a-a8b1-87555ba73b50,1,Lung Opacity
+9a2accbb-06fe-4051-9542-2fa5f0c9e261,1,Lung Opacity
+78abc3f5-ac62-4e42-a6b4-1c44e09cb566,1,Lung Opacity
+6fd0d3d2-a990-41a8-b843-94d2356afe42,1,Lung Opacity
+9b838133-a269-416a-a0b5-9dc3ea7d585e,1,Lung Opacity
+31a00524-b6eb-4d94-99ed-e70827499507,1,Lung Opacity
+9f9b51c5-dd69-4bf8-bb3f-49def4d4b85f,1,Lung Opacity
+7d402380-193a-4aef-92aa-8c80e11217fb,1,Lung Opacity
+73dec8bd-601a-4cbe-9ae8-336c5cbd77e2,1,Lung Opacity
+8ec959f3-27f9-43dc-98d0-dfa7ddf7d9e9,1,Lung Opacity
+7a32a64b-a415-4585-a110-981b913ac959,1,Lung Opacity
+61ce0cf3-07e0-4969-b724-beecc01f8447,1,Lung Opacity
+9aed29ce-85b0-4cc5-9dad-7a1aac9c28b5,1,Lung Opacity
+80b493e1-a3a6-47a2-ae68-6a502c081507,1,Lung Opacity

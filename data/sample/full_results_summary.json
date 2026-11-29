@@ -1,0 +1,16 @@
+{
+ "threshold": 0.4602999985218048,
+ "test_auc": {
+  "full": 0.9768628095551173,
+  "lungs_only": 0.880330922638615,
+  "lungs_removed": 0.9306870479947402
+ },
+ "lungs_only_retrained_auc": {
+  "full": 0.8179103659872892,
+  "lungs_only": 0.9706497918036379,
+  "lungs_removed": 0.6434582511505589
+ },
+ "gradcam_inside_lungs_mean": 0.44856134057044983,
+ "lung_area_mean": 0.37695389153257464,
+ "rsna_auc_pooled": 0.9178700000000001
+}

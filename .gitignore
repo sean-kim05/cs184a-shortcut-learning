@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/chest_xray/
+data/rsna/
+*.pth
+checkpoints/
+.DS_Store
